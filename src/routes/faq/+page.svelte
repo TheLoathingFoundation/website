@@ -34,20 +34,22 @@
 	When a <a
 		href="https://wiki.kingdomofloathing.com/Standard_restrictions"
 		target="_blank"
-		rel="noreferrer">standard item</a
-	>'s mall price has reached at least <em>2x the price of a Mr. Accessory</em> for a month or more, it
-	becomes "mature" at which point it starts to become available for trade.
+		rel="noreferrer"
+	>
+		standard item
+	</a>'s mall price has reached at least <em>2x the price of a Mr. Accessory</em> for a month or more,
+	it becomes "mature" at which point it starts to become available for trade.
 </p>
 <p>
-	Each month some number of EACH mature item is set aside as "available" for trade. <em
-		>If more than one item is mature, some number of EACH would be available.</em
-	>
+	Each month some number of EACH mature item is set aside as "available" for trade. <em>
+		If more than one item is mature, some number of EACH would be available.
+	</em>
 </p>
 <p>
 	We don't make all copies of a given mature item available right away, which helps them stay
-	available for longer. If you really want to know, the formula is <span class="code"
-		>max(1, round(CopiesOfTheMatureItem / 12))</span
-	>.
+	available for longer. If you really want to know, the formula is <span class="code">
+		max(1, round(CopiesOfTheMatureItem / 12))
+	</span>.
 </p>
 <p>Here's an interactive to help explain.</p>
 
@@ -62,9 +64,11 @@
 	Legacy items (those that are no longer in <a
 		href="https://wiki.kingdomofloathing.com/Standard_restrictions"
 		target="_blank"
-		rel="noreferrer">standard</a
-	>) that are worth over 2x a Mr. A are made available in a more controlled way. This is because we
-	have fewer copies of them and they arrive in unpredictable quantities / through donations:
+		rel="noreferrer"
+	>
+		standard
+	</a>) that are worth over 2x a Mr. A are made available in a more controlled way. This is because
+	we have fewer copies of them and they arrive in unpredictable quantities / through donations:
 </p>
 <ul>
 	<li><em>Legacy items are made available in batches of 12 (twelve)*</em>.</li>
@@ -87,9 +91,9 @@
 	<a href="#nonbinding">What if I get a non-binding item from this project?</a>
 </h2>
 <p>
-	If you obtain a non-binding Item of the Month from The Loathing Foundation, we ask that you <em
-		>maintain the spirit of The Loathing Foundation</em
-	> as your relationship with the item develops over time.
+	If you obtain a non-binding Item of the Month from The Loathing Foundation, we ask that you <em>
+		maintain the spirit of The Loathing Foundation
+	</em> as your relationship with the item develops over time.
 </p>
 <p>
 	This means you should use it (or stash it with a clan that will share it), rather than treat it as
@@ -108,8 +112,10 @@
 	Each month TheLoathingFoundation (#3580284) will send a k-mail to everybody <a
 		href="https://forms.gle/Z63oLzmFCPFf4sDb7"
 		target="_blank"
-		rel="noreferrer">who has registered</a
-	> announcing the pool of available items for the month.
+		rel="noreferrer"
+	>
+		who has registered
+	</a> announcing the pool of available items for the month.
 </p>
 <p>
 	Players will have 7 days from the announcement to <em>respond with a ranked list</em> of any available
@@ -180,9 +186,9 @@
 
 <h2 id="sustainability"><a href="#sustainability">How is this sustainable?</a></h2>
 <p>
-	This project actually manages to fund itself! Each time a player buys an item it adds <em
-		>13 Uncle Bucks</em
-	> to the minting pool, which can be used to buy future items.
+	This project actually manages to fund itself! Each time a player buys an item it adds <em>
+		13 Uncle Bucks
+	</em> to the minting pool, which can be used to buy future items.
 </p>
 <p>
 	This means that we only need to have 4 available items in a given month in order to be able to
@@ -210,8 +216,10 @@
 <p>
 	This project is maintained by a few members of the KoL community (primarily slifty #17040367). If
 	you have any questions feel free to kick off a <a
-		href="https://github.com/orgs/TheLoathingFoundation/discussions">discussion</a
-	>.
+		href="https://github.com/orgs/TheLoathingFoundation/discussions"
+	>
+		discussion
+	</a>.
 </p>
 
 <h2 id="canIDonate"><a href="#canIDonate">Can I help support this?</a></h2>
@@ -232,10 +240,10 @@
 </ol>
 <p>You can send donations via kmail to <b>TheLoathingFoundation (#3580284)</b></p>
 <p>
-	Please note: <em
-		>We do NOT deal with meat, only Mr. Accessories, Uncle Bucks, and items that you have bought
-		from Mr. Store.</em
-	>
+	Please note: <em>
+		We do NOT deal with meat, only Mr. Accessories, Uncle Bucks, and items that you have bought from
+		Mr. Store.
+	</em>
 </p>
 
 <h2 id="donationPreferences">
@@ -246,15 +254,15 @@
 	buy new Items of the Month over time.
 </p>
 <p>
-	If you donate an Item of the Month it will added to the number of copies of that item <em
-		>on top of the items that are minted</em
-	>. For example if The Loathing Foundation was going to mint 5 copies of an Item and then received
-	a donation copy of that item it would then have 6 copies total at the end of the month.
+	If you donate an Item of the Month it will added to the number of copies of that item <em>
+		on top of the items that are minted
+	</em>. For example if The Loathing Foundation was going to mint 5 copies of an Item and then
+	received a donation copy of that item it would then have 6 copies total at the end of the month.
 </p>
 <p>
-	If you are donating a copy of the current Item of the Month <em
-		>we ask that you purchase the donated copy from Mr. Store directly</em
-	>, rather than purchasing one from the mall (and therefore removing it from the market).
+	If you are donating a copy of the current Item of the Month <em>
+		we ask that you purchase the donated copy from Mr. Store directly
+	</em>, rather than purchasing one from the mall (and therefore removing it from the market).
 </p>
 <p>(You are also welcome to donate past copies of Items of the Month).</p>
 
@@ -280,10 +288,10 @@
 
 <h2 id="advertising"><a href="#advertising">I want to spread the word, any guidelines?</a></h2>
 <p>
-	<em
-		>We have been asked by the in game chat mods to NOT talk about The Loathing Foundation in chat.</em
-	> We're told it isn't a judgment about this project, but that they have a blanket rule about these types
-	of out-of-game efforts.
+	<em>
+		We have been asked by the in game chat mods to NOT talk about The Loathing Foundation in chat.
+	</em> We're told it isn't a judgment about this project, but that they have a blanket rule about these
+	types of out-of-game efforts.
 </p>
 <p>
 	Please feel free to tell your clan about it, and any other communities you're a part of (so long

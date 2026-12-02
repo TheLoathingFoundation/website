@@ -10,9 +10,9 @@
 
 <div id="mission">
 	The Loathing Foundation provides <em>affordable access</em> to items sold in
-	<a href="https://wiki.kingdomofloathing.com/Mr._Store" target="_blank" rel="noreferrer"
-		>Mr. Store</a
-	>
+	<a href="https://wiki.kingdomofloathing.com/Mr._Store" target="_blank" rel="noreferrer">
+		Mr. Store
+	</a>
 	for players who want to <em>actually use them</em>.
 </div>
 
@@ -21,9 +21,9 @@
 <p>
 	The Loathing Foundation is a philanthropic community project. We provide a way for players to
 	potentially access
-	<a href="https://museum.loathers.net/player/3580284" target="_blank" rel="noreferrer"
-		>past items of the month</a
-	> without having to spend billions of real world dollars.
+	<a href="https://museum.loathers.net/player/3580284" target="_blank" rel="noreferrer">
+		past items of the month
+	</a> without having to spend billions of real world dollars.
 </p>
 
 <h2>How does it work?</h2>
@@ -33,9 +33,9 @@
 	economists have deemed "available for distribution".
 </p>
 <p>
-	Selected players will be able to trade <em
-		>1 Mr. A + 3 Uncle Bucks for one "available" item of their choice</em
-	>.
+	Selected players will be able to trade <em>
+		1 Mr. A + 3 Uncle Bucks for one "available" item of their choice
+	</em>.
 </p>
 <p>
 	The player gets the item, and The Loathing Foundation gets currency to buy future Items of the
@@ -45,9 +45,9 @@
 <h2>Is this some kind of scam?</h2>
 
 <p>
-	No! This is genuinely meant to be a source of discounted Items of the Month. <em
-		>Nobody is making a profit from this</em
-	>, and all proceeds from trades are used to buy more IOTMs for future players. Trades are
+	No! This is genuinely meant to be a source of discounted Items of the Month. <em>
+		Nobody is making a profit from this
+	</em>, and all proceeds from trades are used to buy more IOTMs for future players. Trades are
 	performed via the KoL trade interface.
 </p>
 <p>You can learn more about how it works in <a href={resolve('/faq')}>the FAQ</a>.</p>
