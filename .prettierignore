@@ -11,8 +11,3 @@ node_modules
 pnpm-lock.yaml
 package-lock.json
 yarn.lock
-
-# Files not yet formatted for prettier-plugin-svelte 4.2. Each comes out of this
-# block in a commit of its own, alongside the reformatting it took.
-src/routes/+page.svelte
-src/routes/faq/+page.svelte
